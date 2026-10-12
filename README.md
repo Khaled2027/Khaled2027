@@ -4,9 +4,6 @@ I'm a Data Science & AI student at GISMA University of Applied Sciences in Berli
 
 Currently working with Python and building portfolio projects with Streamlit and Plotly on the side.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-hamady-047b9227a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khaledhamady08@gmail.com)
-
 ### 💻 Tech Stack
 
 ![](https://skillicons.dev/icons?i=python,r,postgres,vscode)
