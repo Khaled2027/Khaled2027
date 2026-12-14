@@ -2,8 +2,6 @@
 
 I'm a Data Science & AI student at GISMA University of Applied Sciences in Berlin. I'm building toward a career in data engineering and analytics engineering. Focused on pipelines, infrastructure, and turning raw data into something actually useful.
 
-Currently working with Python and building portfolio projects with Streamlit and Plotly on the side.
-
 ### 💻 Tech Stack
 
 ![](https://skillicons.dev/icons?i=python,r,postgres,vscode)
